@@ -1,0 +1,36 @@
+.bg-img {
+    background-image: url(../img/wp_purpleCamo.jpg);
+}
+
+.title-home {
+    font-family: "sweet purple";
+    font-size: 6em;
+}
+
+.subtitle-home {
+    font-family: "Comic Sans MS";
+    font-size: 2.5em;
+    font-weight: lighter;
+}
+
+/* La barra queda por encima del contenido para que el menu del perfil no se superponga */
+.navbar {
+    position: relative;
+    z-index: 1030;
+}
+
+/* Avisos de exito/error: flotan centrados por debajo de la barra de menu (no tapan el Home) */
+.alert-floating {
+    position: fixed;
+    top: 7rem;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2000;
+    width: max-content;
+    max-width: 90vw;
+}
+
+/* En las paginas sin barra de menu (login, registro, recuperar contraseña) van arriba de todo */
+.alert-floating-top {
+    top: 1rem;
+}
