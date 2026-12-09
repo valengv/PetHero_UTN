@@ -17,7 +17,7 @@ Desde el otro lado, el cuidador al recibir una notificación solicitando sus ser
 
 1. Copiar el proyecto en `htdocs/PetHero` (o el nombre que quieras) e iniciar Apache y MySQL.
 2. En phpMyAdmin, importar `Database/pethero_2022.sql` (crea la base `pethero_2022` con datos de ejemplo).
-3. Mails: la cuenta SMTP se configura en `Config/Config.local.php` (si falta, copiar `Config/Config.local.example.php` y completarlo). Ese archivo no se sube a git.
+3. Mails: la cuenta SMTP se configura en `Config/Config.local.php` (si falta, copiar `Config/Config.local.example.php` y completarlo). 
 4. Abrir `http://localhost/PetHero/`. Usuarios de ejemplo (contraseña `123456`): `dueno1@pethero.test`, `dueno2@pethero.test`, `guardian1@pethero.test`, `guardian2@pethero.test`, `guardian3@pethero.test`.
 
 ----------------------------------------------------------------------------------------------------------------------------------------
